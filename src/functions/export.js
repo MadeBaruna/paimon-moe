@@ -120,7 +120,7 @@ async function addInformation(workbook) {
   };
 
   sheet.addRow(['Paimon.moe Wish History Export']);
-  sheet.addRow(['Version', 3]);
+  sheet.addRow(['Version', 4]);
   sheet.addRow(['Export Date', dayjs().format('YYYY-MM-DD HH:mm:ss')]);
 
   sheet.mergeCells('A1:B1');
@@ -134,7 +134,7 @@ async function addInformation(workbook) {
 async function addWishHistory(workbook) {
   for (const [id, category] of Object.entries(bannerCategories)) {
     const sheet = workbook.getWorksheet(category);
-    sheet.columns = [
+    const _columns = [
       { header: 'Type', width: 9 },
       { header: 'Name', width: 32 },
       { header: 'Time', width: 22, style: { alignment: { horizontal: 'left' } } },
@@ -146,6 +146,14 @@ async function addWishHistory(workbook) {
       { header: 'Part', width: 9 },
       // { header: 'Icon', width: 5.5 },
     ];
+
+    const withRate = id === 'character-event' || id === 'weapon-event';
+    if (withRate) {
+      _columns.push(
+        { header: 'Guaranteed', width: 11 },
+      )
+    }
+    sheet.columns = _columns;
 
     sheet.getRow(1).font = {
       bold: true,
@@ -168,7 +176,7 @@ async function addWishHistory(workbook) {
       lastBanner = pull.banner.image;
       lastTime = pull.time;
 
-      const row = sheet.addRow([
+      const _row = [
         pull.type[0].toUpperCase() + pull.type.slice(1),
         pull.name,
         pull.time,
@@ -178,10 +186,14 @@ async function addWishHistory(workbook) {
         groupCount,
         pull.code === '400' ? bannersDual[pull.banner.fullName][1].name : pull.banner.name,
         pull.code === '400' ? 'Wish 2' : '',
-      ]);
+      ]
+      if (withRate) {
+        _row.push(pull.rarity > 3 ? (pull.guaranteed ? 'Guaranteed' : (pull.loseRateOff ? 'Lost 50/50' : 'Won 50/50')) : '')
+      }
+      const row = sheet.addRow(_row);
 
       const bgColor = pull.striped ? 'ffeeeeee' : 'ffffffff';
-      for (let i = 1; i <= 9; i++) {
+      for (let i = 1; i <= 10; i++) {
         row.getCell(i).fill = {
           type: 'pattern',
           pattern: 'solid',

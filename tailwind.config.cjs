@@ -12,6 +12,7 @@ module.exports = {
     fontFamily: {
       display: ['Catamaran', 'sans-serif'],
       body: ['Poppins', 'sans-serif'],
+      mono: ['Noto Sans Mono', 'monospace'],
     },
     colors: {
       transparent: 'transparent',

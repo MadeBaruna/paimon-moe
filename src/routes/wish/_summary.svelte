@@ -254,6 +254,9 @@
               percentage:
                 counterData.rateoff.legendary.win /
                 (counterData.rateoff.legendary.win + counterData.rateoff.legendary.lose),
+              avgPityFeatured: counterData.rateoff.legendary.avgPityFeatured,
+              totalFeatured: counterData.rateoff.legendary.featuredTotal,
+              percentageFeatured: counterData.rateoff.legendary.featuredTotal / counterData.rateoff.legendary.total,
             };
 
             percentages[type.id].winRateOff.legendary = avg[type.id].legendary.rateOff.percentage;

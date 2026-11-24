@@ -161,8 +161,8 @@ export async function process(id) {
       pull.type === 'character'
         ? characters[pull.id]
         : pull.type === 'weapon'
-        ? weaponList[pull.id]
-        : { name: 'Unknown', rarity: 3 };
+          ? weaponList[pull.id]
+          : { name: 'Unknown', rarity: 3 };
 
     selectedBanners[currentBannerIndex].total++;
 
@@ -184,6 +184,7 @@ export async function process(id) {
       if (currentBanner.featured) {
         newPull.guaranteed = rateUp;
         rateUp = !currentBanner.featured.includes(newPull.id);
+        newPull.loseRateOff = rateUp;
         if (rateUp) {
           selectedBanners[currentBannerIndex].rateOffLegendary.lose++;
           rateOffLegendary.lose++;
@@ -203,6 +204,7 @@ export async function process(id) {
       if (currentBanner.featuredRare) {
         newPull.guaranteed = rateUpRare;
         rateUpRare = !currentBanner.featuredRare.includes(newPull.id);
+        newPull.loseRateOff = rateUp;
 
         if (rateUpRare) {
           selectedBanners[currentBannerIndex].rateOffRare.lose++;

@@ -448,8 +448,13 @@
     rateUpRare = false;
 
     let rateOffLegendary = {
+      total: 0,
       win: 0,
       lose: 0,
+      prevPity: 0,
+      totalPityFeatured: 0,
+      avgPityFeatured: 0,
+      featuredTotal: 0,
       maxStreak: 0,
       currentStreak: 0,
     };
@@ -512,16 +517,25 @@
           const winRateOff = currentSelectedBanner.featured.includes(combined[i].id);
           rateUp = !winRateOff;
           combined[i].rate = guaranteed + winRateOff;
-          console.log(combined[i], guaranteed, winRateOff, currentSelectedBanner);
+          rateOffLegendary.total++;
+          // console.log(combined[i], guaranteed, winRateOff, currentSelectedBanner);
 
           if (rateUp) {
             rateOffLegendary.lose++;
             rateOffLegendary.maxStreak = Math.max(rateOffLegendary.maxStreak, rateOffLegendary.currentStreak);
             rateOffLegendary.currentStreak = 0;
           } else if (!guaranteed) {
+            rateOffLegendary.totalPityFeatured += legendary;
+            rateOffLegendary.featuredTotal++;
             rateOffLegendary.win++;
             rateOffLegendary.currentStreak++;
           }
+
+          if (combined[i].rate == 2) {
+            rateOffLegendary.totalPityFeatured += rateOffLegendary.prevPity + legendary;
+            rateOffLegendary.featuredTotal++;
+          }
+          rateOffLegendary.prevPity = legendary;
         }
 
         latestLegendary = combined[i];
@@ -580,6 +594,7 @@
       }
 
       rateOffLegendary.maxStreak = Math.max(rateOffLegendary.maxStreak, rateOffLegendary.currentStreak);
+      rateOffLegendary.avgPityFeatured = rateOffLegendary.totalPityFeatured / rateOffLegendary.featuredTotal;
       rateOffRare.maxStreak = Math.max(rateOffRare.maxStreak, rateOffRare.currentStreak);
 
       data.guaranteed = {
@@ -1028,13 +1043,13 @@
           >
             {$t('wish.import.method.pc5')}
           </button>
-          <!-- <button
-            disabled={processingLog}
-            on:click={() => changeSelectedType('pclocal')}
-            class="pill {selectedType === 'pclocal' ? 'active' : ''}"
-          >
-            Local Importer
-          </button> -->
+          <!-- <button -->
+          <!--   disabled={processingLog} -->
+          <!--   on:click={() => changeSelectedType('pclocal')} -->
+          <!--   class="pill {selectedType === 'pclocal' ? 'active' : ''}" -->
+          <!-- > -->
+          <!--   Local Importer -->
+          <!-- </button> -->
         </div>
       </div>
     </div>

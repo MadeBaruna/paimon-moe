@@ -14,6 +14,10 @@
     maximumFractionDigits: 2,
     minimumFractionDigits: 0,
   });
+  let fracNumberFormat = Intl.NumberFormat('en', {
+    maximumFractionDigits: 2,
+    minimumFractionDigits: 2,
+  });
 
   function calculateColor(percentage) {
     const hue = percentage * colorMultiplier;
@@ -38,26 +42,42 @@
       <td class="text-legendary-from font-semibold pr-2 md:pr-4 border-t border-gray-700">
         5 <Icon path={mdiStar} color="#FFB13F" size="0.6" />
       </td>
-      <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+      <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
         {numberFormat.format(avg.legendary.total)}
       </td>
-      <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-        {numberFormat.format(avg.legendary.percentage * 100)}%
+      <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.legendary.percentage * 100)}%
       </td>
-      <td class="text-legendary-from font-semibold text-right border-t border-gray-700">
-        {numberFormat.format(avg.legendary.pity)}
+      <td class="text-legendary-from font-semibold text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.legendary.pity)}
       </td>
     </tr>
+    {#if avg.legendary.rateOff !== undefined && avg.legendary.rateOff.avgPityFeatured !== undefined}
+      <tr>
+        <td class="text-legendary-from font-semibold pl-4 md:pl-4 pr-2 md:pr-4 border-t border-gray-700">
+          └ Featured
+        </td>
+        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+          {numberFormat.format(avg.legendary.rateOff.totalFeatured)}
+        </td>
+        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+          {fracNumberFormat.format(avg.legendary.rateOff.percentageFeatured * 100)}%
+        </td>
+        <td class="text-legendary-from font-semibold text-right border-t border-gray-700 font-mono">
+          {fracNumberFormat.format(avg.legendary.rateOff.avgPityFeatured)}
+        </td>
+      </tr>
+    {/if}
     {#if avg.legendary.rateOff !== undefined}
       <tr>
         <td class="text-legendary-from font-semibold pl-4 md:pl-4 pr-2 md:pr-4 border-t border-gray-700">
           └ {$t(type.id === 'weapon-event' ? 'wish.summary.winRateOffWeapon' : 'wish.summary.winRateOff')}
         </td>
-        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
           {numberFormat.format(avg.legendary.rateOff.total)}
         </td>
-        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-          {numberFormat.format(avg.legendary.rateOff.percentage * 100)}%
+        <td class="text-legendary-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+          {fracNumberFormat.format(avg.legendary.rateOff.percentage * 100)}%
         </td>
         <td class="text-legendary-from font-semibold text-right border-t border-gray-700" />
       </tr>
@@ -66,42 +86,42 @@
       <td class="text-rare-from font-semibold pr-2 md:pr-4 border-t border-gray-700">
         4 <Icon path={mdiStar} color="#AD76B0" size="0.6" />
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
         {numberFormat.format(avg.rare.total)}
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.percentage * 100)}%
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.percentage * 100)}%
       </td>
-      <td class="text-rare-from font-semibold text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.pity)}
+      <td class="text-rare-from font-semibold text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.pity)}
       </td>
     </tr>
     <tr>
       <td class="text-rare-from font-semibold pl-4 md:pl-4 pr-2 md:pr-4 border-t border-gray-700">
         └ {$t('wish.summary.character')}
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
         {numberFormat.format(avg.rare.character.total)}
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.character.percentage * 100)}%
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.character.percentage * 100)}%
       </td>
-      <td class="text-rare-from font-semibold text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.character.pity)}
+      <td class="text-rare-from font-semibold text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.character.pity)}
       </td>
     </tr>
     <tr>
       <td class="text-rare-from font-semibold pl-4 md:pl-4 pr-2 md:pr-4 border-t border-gray-700">
         └ {$t('wish.summary.weapon')}
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
         {numberFormat.format(avg.rare.weapon.total)}
       </td>
-      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.weapon.percentage * 100)}%
+      <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.weapon.percentage * 100)}%
       </td>
-      <td class="text-rare-from font-semibold text-right border-t border-gray-700">
-        {numberFormat.format(avg.rare.weapon.pity)}
+      <td class="text-rare-from font-semibold text-right border-t border-gray-700 font-mono">
+        {fracNumberFormat.format(avg.rare.weapon.pity)}
       </td>
     </tr>
     {#if avg.rare.rateOff !== undefined}
@@ -109,11 +129,11 @@
         <td class="text-rare-from font-semibold pl-4 md:pl-4 pr-2 md:pr-4 border-t border-gray-700">
           └ {$t('wish.summary.winRateOff')}
         </td>
-        <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
+        <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
           {numberFormat.format(avg.rare.rateOff.total)}
         </td>
-        <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700">
-          {numberFormat.format(avg.rare.rateOff.percentage * 100)}%
+        <td class="text-rare-from font-semibold pr-2 md:pr-4 text-right border-t border-gray-700 font-mono">
+          {fracNumberFormat.format(avg.rare.rateOff.percentage * 100)}%
         </td>
         <td class="text-rare-from font-semibold text-right border-t border-gray-700" />
       </tr>
