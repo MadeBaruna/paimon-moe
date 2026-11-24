@@ -50,6 +50,17 @@ export const eventsData = [
       url: 'https://www.hoyolab.com/article/46771533',
       showOnHome: true,
     },
+    {
+      name: 'Frames of Fierce Splendor',
+      pos: '0% 80%',
+      zoom: '100%',
+      image: 'Frames of Fierce Splendor tmp.webp',
+      start: '2026-11-27 10:00:00',
+      end: '2026-12-07 03:59:59',
+      color: '#d9e1f1',
+      url: 'https://www.hoyolab.com/article/47495002',
+      showOnHome: true,
+    },
   ],
   [
     {
@@ -72,6 +83,27 @@ export const eventsData = [
       color: '#d3f4fd',
       zoom: '200%',
       url: 'https://www.hoyolab.com/article/47058278',
+      showOnHome: true,
+    },
+    {
+      name: 'Stress Block Smashing Project',
+      pos: '0% 20%',
+      image: 'Stress Block Smashing Project.png',
+      start: '2026-11-20 10:00:00',
+      end: '2026-11-30 03:59:59',
+      color: '#96ccf0',
+      zoom: '200%',
+      url: 'https://www.hoyolab.com/article/47482557',
+      showOnHome: true,
+    },
+    {
+      name: 'Ley Line Overflow',
+      pos: '0% 35%',
+      image: 'leyline_overflow.jpg',
+      start: '2026-12-07 04:00:00',
+      end: '2026-12-14 03:59:59',
+      color: '#43DA8C',
+      url: 'https://www.hoyolab.com/article/47495002',
       showOnHome: true,
     },
   ],
@@ -173,6 +205,17 @@ export const eventsData = [
       timezoneDependent: true,
       showOnHome: true,
     },
+    {
+      name: 'Harmonious Abundance - Zibai Banner',
+      pos: '20% 12%',
+      zoom: '200%',
+      image: 'Harmonious Abundance 2.png',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#fffdf0',
+      url: 'https://www.hoyolab.com/article/47494924',
+      showOnHome: true,
+    },
   ],
   [
     {
@@ -210,6 +253,17 @@ export const eventsData = [
       timezoneDependent: true,
       showOnHome: true,
     },
+    {
+      name: 'Ya-hoho! Compendium - Zibai Banner',
+      pos: '30% 15%',
+      zoom: '200%',
+      image: 'Ya-hoho! Compendium 2.png',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#fcdcd0',
+      url: 'https://www.hoyolab.com/article/47494924',
+      showOnHome: true,
+    },
   ],
   [
     {
@@ -245,6 +299,30 @@ export const eventsData = [
       color: '#ffb169',
       url: 'https://www.hoyolab.com/article/47284168',
       timezoneDependent: true,
+      showOnHome: true,
+    },
+    {
+      name: 'Epitome Invocation - Weapon Banner',
+      pos: '40% 40%',
+      zoom: '200%',
+      image: 'Epitome Invocation 108.png',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#ffb169',
+      url: 'https://www.hoyolab.com/article/47494924',
+      showOnHome: true,
+    },
+  ],
+  [
+    {
+      name: 'Names Forged Beneath Blazing Skies - Chronicled Wish Banner',
+      pos: '50% 20%',
+      zoom: '200%',
+      image: 'Names Forged Beneath Blazing Skies 1.png',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#f1ede9',
+      url: 'https://www.hoyolab.com/article/47494924',
       showOnHome: true,
     },
   ],
@@ -290,6 +368,26 @@ export const eventsData = [
       description:
         "When a character triggers a Superconduct, Stellar-Conduct, Cryo Swirl, Stellar Swirl, Frozen, or Shatter reaction on an opponent, or deals Stellar-Conduct or Stellar Swirl DMG to an opponent, a shockwave will be unleashed at the opponent's position, dealing True DMG. This effect can be triggered once every 2s.",
     },
+    {
+      name: 'Spiral Abyss',
+      image: 'spiral_abyss.jpg',
+      pos: '50% 20%',
+      start: '2026-11-16 04:00:00',
+      end: '2026-12-16 04:00:00',
+      color: '#4299E1',
+      description:
+        "When a character triggers Superconduct or Stellar-Conduct reaction on an opponent, they gain 1 stack count, and when the stack count reaches 3, a shockwave is unleashed at the opponent's position, dealing True DMG and consuming all stack counts at the same time. Up to 1 stack count can be gained every 0.1s. A shockwave can be unleashed this way every 4s.",
+    },
+    {
+      name: 'Spiral Abyss',
+      image: 'spiral_abyss.jpg',
+      pos: '50% 20%',
+      start: '2026-12-16 04:00:00',
+      end: '2027-01-16 04:00:00',
+      color: '#4299E1',
+      description:
+        "When a character deals Stellar-Conduct or Stellar Swirl DMG on an opponent, they gain 1 stack count, and when the stack count reaches 6, a shockwave is unleashed at the opponent's position, dealing True DMG and consuming all stack counts at the same time. Up to 1 stack count can be gained every 0.1s. A shockwave can be unleashed this way every 6s.",
+    },
   ],
   [
     {
@@ -329,7 +427,8 @@ export const eventsData = [
       start: '2026-12-01 04:00:00',
       end: '2027-01-01 04:00:00',
       color: '#777df3',
-      description: '',
+      description:
+        'Required Elemental Types: Pyro, Hydro, and Geo.\nOpening Characters: Arlecchino, Bennett, Furina, Xingqiu, Navia, and Illuga.\nSpecial Guest Stars: Chasca, Varesa, Kinich, and Iansan.',
     },
   ],
   [
