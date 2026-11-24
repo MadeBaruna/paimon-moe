@@ -31,10 +31,10 @@
       percentage: '...',
     },
   };
-  const bannerId = 300108;
-  const image = 'furina mitya.webp';
+  const bannerId = 300109;
+  const image = 'linnea zibai.webp';
   const width = 800;
-  const height = 377;
+  const height = 433;
 
   let loading = true;
   let user = '';
