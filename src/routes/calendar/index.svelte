@@ -409,7 +409,7 @@
         <div class="grid grid-cols-7 gap-x-1 pt-1">
           {#each week as day}
             <div
-              class="scrollbar overflow-y-auto bg-background rounded-xl h-28 relative flex flex-col {day.t
+              class="scrollbar overflow-y-auto overflow-x-hidden bg-background rounded-xl h-28 relative flex flex-col {day.t
                 ? 'ring-2 ring-primary'
                 : ''} {day.h ? 'ring-2 ring-green-400' : ''}"
             >
@@ -443,7 +443,7 @@
                     <!-- <img class="w-6 h-6 inline" src="/images/intertwined_fate.png" alt="fate" /> -->
                   </div>
                 {/if}
-                 {#if day.wh}
+                {#if day.wh}
                   <div
                     on:click={() => openDetail('banners', day.wh, 'chronicled')}
                     style="--tw-ring-color: {day.wh.color}; background-color: {day.wh.color};"
@@ -560,17 +560,7 @@
   }
 
   .scrollbar {
-    scrollbar-color: transparent rgba(0, 0, 0, 0.35);
-  }
-  .scrollbar::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
-  }
-  .scrollbar::-webkit-scrollbar-thumb {
-    background: rgba(0, 0, 0, 0.35);
-    @apply rounded-xl;
-  }
-  .scrollbar::-webkit-scrollbar-track {
-    background: transparent;
+    scrollbar-color: rgba(255, 255, 255, 0.35) rgba(0, 0, 0, 0.35);
+    scrollbar-width: thin;
   }
 </style>

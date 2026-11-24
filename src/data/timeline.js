@@ -254,7 +254,7 @@ export const eventsData = [
       showOnHome: true,
     },
     {
-      name: 'Ya-hoho! Compendium - Zibai Banner',
+      name: 'Ya-hoho! Compendium - Linnea Banner',
       pos: '30% 15%',
       zoom: '200%',
       image: 'Ya-hoho! Compendium 2.png',

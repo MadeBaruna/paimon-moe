@@ -2053,4 +2053,28 @@ export const bannersDual = {
       timezoneDependent: true,
     },
   ],
+  'Harmonious Abundance 2': [
+    {
+      name: 'Harmonious Abundance',
+      image: 2,
+      shortName: 'Zibai',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#fffdf0',
+      featured: ['zibai', 'linnea'],
+      featuredRare: ['illuga', 'aino', 'ningguang'],
+      version: '7.2',
+    },
+    {
+      name: 'Ya-hoho! Compendium',
+      image: 2,
+      shortName: 'Linnea',
+      start: '2026-11-24 18:00:00',
+      end: '2026-12-15 14:59:59',
+      color: '#fffdf0',
+      featured: ['zibai', 'linnea'],
+      featuredRare: ['illuga', 'aino', 'ningguang'],
+      version: '7.2',
+    },
+  ]
 };
