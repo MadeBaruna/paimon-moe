@@ -2076,5 +2076,31 @@ export const bannersDual = {
       featuredRare: ['illuga', 'aino', 'ningguang'],
       version: '7.2',
     },
-  ]
+  ],
+  'Darkest Night Turns to Dawn 1': [
+    {
+      name: 'Darkest Night Turns to Dawn',
+      image: 1,
+      shortName: 'Anastasya',
+      start: '2026-12-16 06:00:00',
+      end: '2027-01-05 17:59:59',
+      color: '#e0ffff',
+      featured: ['anastasya', 'danica'],
+      featuredRare: ['alyosha', 'layla', 'sucrose'],
+      version: '7.3',
+      timezoneDependent: true,
+    },
+    {
+      name: "In the Pale Star's Service",
+      image: 1,
+      shortName: 'Danica',
+      start: '2026-12-16 06:00:00',
+      end: '2027-01-05 17:59:59',
+      color: '#95d8e2',
+      featured: ['anastasya', 'danica'],
+      featuredRare: ['alyosha', 'layla', 'sucrose'],
+      version: '7.3',
+      timezoneDependent: true,
+    },
+  ],
 };
