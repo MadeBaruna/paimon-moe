@@ -68,6 +68,7 @@
     '7.0',
     '7.1',
     '7.2',
+    '7.3',
   ].reduce((acc, version) => {
     const parent = version.split('.')[0];
     if (!acc[parent]) acc[parent] = [];
