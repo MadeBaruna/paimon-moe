@@ -20517,4 +20517,343 @@ export const weaponList = {
       },
     ],
   },
+  silverdawn: {
+    id: 'silverdawn',
+    name: 'Silverdawn',
+    rarity: 5,
+    atk: 48,
+    secondary: 'CRIT DMG',
+    type: weapons.bow,
+    source: 'Wish',
+    ascension: [
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_revival,
+            amount: 5,
+          },
+          {
+            item: itemList.snowborn_heartshard,
+            amount: 5,
+          },
+          {
+            item: itemList.ethereal_glimmershard,
+            amount: 3,
+          },
+        ],
+        mora: 10000,
+      },
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_ceremony,
+            amount: 5,
+          },
+          {
+            item: itemList.snowborn_heartshard,
+            amount: 18,
+          },
+          {
+            item: itemList.ethereal_glimmershard,
+            amount: 12,
+          },
+        ],
+        mora: 20000,
+      },
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_ceremony,
+            amount: 9,
+          },
+          {
+            item: itemList.snowborn_mirrorheart,
+            amount: 9,
+          },
+          {
+            item: itemList.ethereal_crystal,
+            amount: 9,
+          },
+        ],
+        mora: 30000,
+      },
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_lament,
+            amount: 5,
+          },
+          {
+            item: itemList.snowborn_mirrorheart,
+            amount: 18,
+          },
+          {
+            item: itemList.ethereal_crystal,
+            amount: 14,
+          },
+        ],
+        mora: 45000,
+      },
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_lament,
+            amount: 9,
+          },
+          {
+            item: itemList.snowborn_heart_of_ignorance,
+            amount: 14,
+          },
+          {
+            item: itemList.ethereal_crystalscale_stone,
+            amount: 9,
+          },
+        ],
+        mora: 55000,
+      },
+      {
+        items: [
+          {
+            item: itemList.the_frost_emperors_farewell,
+            amount: 6,
+          },
+          {
+            item: itemList.snowborn_heart_of_ignorance,
+            amount: 27,
+          },
+          {
+            item: itemList.ethereal_crystalscale_stone,
+            amount: 18,
+          },
+        ],
+        mora: 65000,
+      },
+    ],
+  },
+  torrents_of_spring: {
+    id: 'torrents_of_spring',
+    name: 'Torrents of Spring',
+    rarity: 5,
+    atk: 49,
+    secondary: 'ATK%',
+    type: weapons.claymore,
+    source: 'Wish',
+    ascension: [
+      {
+        items: [
+          {
+            item: itemList.rise_of_the_pale_star_army,
+            amount: 5,
+          },
+          {
+            item: itemList.accreted_fragment,
+            amount: 5,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 3,
+          },
+        ],
+        mora: 10000,
+      },
+      {
+        items: [
+          {
+            item: itemList.muster_of_the_pale_star_army,
+            amount: 5,
+          },
+          {
+            item: itemList.accreted_fragment,
+            amount: 18,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 12,
+          },
+        ],
+        mora: 20000,
+      },
+      {
+        items: [
+          {
+            item: itemList.muster_of_the_pale_star_army,
+            amount: 9,
+          },
+          {
+            item: itemList.accreted_mass,
+            amount: 9,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 9,
+          },
+        ],
+        mora: 30000,
+      },
+      {
+        items: [
+          {
+            item: itemList.clarion_of_the_pale_star_army,
+            amount: 5,
+          },
+          {
+            item: itemList.accreted_mass,
+            amount: 18,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 14,
+          },
+        ],
+        mora: 45000,
+      },
+      {
+        items: [
+          {
+            item: itemList.clarion_of_the_pale_star_army,
+            amount: 9,
+          },
+          {
+            item: itemList.accreted_growth,
+            amount: 14,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 9,
+          },
+        ],
+        mora: 55000,
+      },
+      {
+        items: [
+          {
+            item: itemList.triumph_of_the_pale_star_army,
+            amount: 6,
+          },
+          {
+            item: itemList.accreted_growth,
+            amount: 27,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 18,
+          },
+        ],
+        mora: 65000,
+      },
+    ],
+  },
+  blazing_lionfang: {
+    id: 'blazing_lionfang',
+    name: 'Blazing Lionfang',
+    rarity: 4,
+    atk: 42,
+    secondary: 'Energy Recharge',
+    type: weapons.claymore,
+    source: 'Event',
+    ascension: [
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_terror,
+            amount: 3,
+          },
+          {
+            item: itemList.snowborn_heartshard,
+            amount: 3,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 2,
+          },
+        ],
+        mora: 5000,
+      },
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_hesitance,
+            amount: 3,
+          },
+          {
+            item: itemList.snowborn_heartshard,
+            amount: 12,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 8,
+          },
+        ],
+        mora: 15000,
+      },
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_hesitance,
+            amount: 6,
+          },
+          {
+            item: itemList.snowborn_mirrorheart,
+            amount: 6,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 6,
+          },
+        ],
+        mora: 20000,
+      },
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_resolve,
+            amount: 3,
+          },
+          {
+            item: itemList.snowborn_mirrorheart,
+            amount: 12,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 9,
+          },
+        ],
+        mora: 30000,
+      },
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_resolve,
+            amount: 6,
+          },
+          {
+            item: itemList.snowborn_heart_of_ignorance,
+            amount: 9,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 6,
+          },
+        ],
+        mora: 35000,
+      },
+      {
+        items: [
+          {
+            item: itemList.blazing_sacrificial_hearts_splendor,
+            amount: 4,
+          },
+          {
+            item: itemList.snowborn_heart_of_ignorance,
+            amount: 18,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 12,
+          },
+        ],
+        mora: 45000,
+      },
+    ],
+  },
 };
