@@ -31,10 +31,10 @@
       percentage: '...',
     },
   };
-  const bannerId = 300109;
-  const image = 'linnea zibai.webp';
+  const bannerId = 300110;
+  const image = 'danica anastasya.webp';
   const width = 800;
-  const height = 433;
+  const height = 429;
 
   let loading = true;
   let user = '';
