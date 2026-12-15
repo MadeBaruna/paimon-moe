@@ -2368,4 +2368,13 @@ export const itemList = {
     name: 'Snowborn Heart of Ignorance',
     rarity: 4,
   },
+  effulgent_illusions_crown: {
+    id: 'effulgent_illusions_crown',
+    name: "Effulgent Illusion's Crown",
+  },
+  damaged_flint: {
+    id: 'damaged_flint',
+    name: 'Damaged Flint',
+    rarity: 4,
+  },
 };

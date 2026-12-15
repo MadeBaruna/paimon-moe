@@ -874,6 +874,152 @@ export const characters = {
     },
     element: elements.pyro,
   },
+  anastasya: {
+    id: 'anastasya',
+    name: 'Anastasya',
+    rarity: 5,
+    weapon: weapons.bow,
+    stats: {
+      hp: 12736,
+      atk: 356,
+      def: 779,
+    },
+    ascension: [
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_sliver,
+            amount: 1,
+          },
+          {
+            item: itemList.none,
+            amount: null,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 3,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 3,
+          },
+        ],
+        mora: 20000,
+      },
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_fragment,
+            amount: 3,
+          },
+          {
+            item: itemList.shattered_stability_anchor,
+            amount: 2,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 10,
+          },
+          {
+            item: itemList.chimeric_core,
+            amount: 15,
+          },
+        ],
+        mora: 40000,
+      },
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_fragment,
+            amount: 6,
+          },
+          {
+            item: itemList.shattered_stability_anchor,
+            amount: 4,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 20,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 12,
+          },
+        ],
+        mora: 60000,
+      },
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_chunk,
+            amount: 3,
+          },
+          {
+            item: itemList.shattered_stability_anchor,
+            amount: 8,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 30,
+          },
+          {
+            item: itemList.symbiotic_chimeric_nucleus,
+            amount: 18,
+          },
+        ],
+        mora: 80000,
+      },
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_chunk,
+            amount: 6,
+          },
+          {
+            item: itemList.shattered_stability_anchor,
+            amount: 12,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 45,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 12,
+          },
+        ],
+        mora: 100000,
+      },
+      {
+        items: [
+          {
+            item: itemList.shivada_jade_gemstone,
+            amount: 6,
+          },
+          {
+            item: itemList.shattered_stability_anchor,
+            amount: 20,
+          },
+          {
+            item: itemList.fairy_wormwood,
+            amount: 60,
+          },
+          {
+            item: itemList.prime_chimeric_nexus,
+            amount: 24,
+          },
+        ],
+        mora: 120000,
+      },
+    ],
+    material: {
+      material: [itemList.chimeric_core, itemList.symbiotic_chimeric_nucleus, itemList.prime_chimeric_nexus],
+      book: [itemList.teachings_of_charity, itemList.guide_to_charity, itemList.philosophies_of_charity],
+      boss: itemList.effulgent_illusions_crown,
+    },
+    element: elements.cryo,
+    new: true,
+  },
   arataki_itto: {
     id: 'arataki_itto',
     name: 'Arataki Itto',
@@ -3483,6 +3629,152 @@ export const characters = {
       boss: itemList.eroded_scale_feather,
     },
     element: elements.hydro,
+  },
+  danica: {
+    id: 'danica',
+    name: 'Danica',
+    rarity: 5,
+    weapon: weapons.claymore,
+    stats: {
+      hp: 13042,
+      atk: 337,
+      def: 776,
+    },
+    ascension: [
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_sliver,
+            amount: 1,
+          },
+          {
+            item: itemList.none,
+            amount: null,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 3,
+          },
+          {
+            item: itemList.ethereal_glimmershard,
+            amount: 3,
+          },
+        ],
+        mora: 20000,
+      },
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_fragment,
+            amount: 3,
+          },
+          {
+            item: itemList.damaged_flint,
+            amount: 2,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 10,
+          },
+          {
+            item: itemList.ethereal_glimmershard,
+            amount: 15,
+          },
+        ],
+        mora: 40000,
+      },
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_fragment,
+            amount: 6,
+          },
+          {
+            item: itemList.damaged_flint,
+            amount: 4,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 20,
+          },
+          {
+            item: itemList.ethereal_crystal,
+            amount: 12,
+          },
+        ],
+        mora: 60000,
+      },
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_chunk,
+            amount: 3,
+          },
+          {
+            item: itemList.damaged_flint,
+            amount: 8,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 30,
+          },
+          {
+            item: itemList.ethereal_crystal,
+            amount: 18,
+          },
+        ],
+        mora: 80000,
+      },
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_chunk,
+            amount: 6,
+          },
+          {
+            item: itemList.damaged_flint,
+            amount: 12,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 45,
+          },
+          {
+            item: itemList.ethereal_crystalscale_stone,
+            amount: 12,
+          },
+        ],
+        mora: 100000,
+      },
+      {
+        items: [
+          {
+            item: itemList.vajrada_amethyst_gemstone,
+            amount: 6,
+          },
+          {
+            item: itemList.damaged_flint,
+            amount: 20,
+          },
+          {
+            item: itemList.flockingweed,
+            amount: 60,
+          },
+          {
+            item: itemList.ethereal_crystalscale_stone,
+            amount: 24,
+          },
+        ],
+        mora: 120000,
+      },
+    ],
+    material: {
+      material: [itemList.ethereal_glimmershard, itemList.ethereal_crystal, itemList.ethereal_crystalscale_stone],
+      book: [itemList.teachings_of_glory, itemList.guide_to_glory, itemList.philosophies_of_glory],
+      boss: itemList.twisted_withered_branch,
+    },
+    element: elements.electro,
+    new: true,
   },
   dehya: {
     id: 'dehya',
@@ -10170,7 +10462,6 @@ export const characters = {
       boss: itemList.mask_of_the_virtuous_doctor,
     },
     element: elements.electro,
-    new: true,
   },
   mona: {
     id: 'mona',
@@ -15294,7 +15585,6 @@ export const characters = {
       boss: itemList.counterfeit_resin,
     },
     element: elements.electro,
-    new: true,
   },
   varesa: {
     id: 'varesa',
