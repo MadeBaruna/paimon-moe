@@ -1,6 +1,7 @@
 <script>
   import { t } from 'svelte-i18n';
   import localforage from 'localforage';
+  import { accountKeys, resetKeys } from '../../stores/accountKeys';
 
   import { mdiCheckCircleOutline, mdiDiscord, mdiGithub, mdiGoogleDrive, mdiLoading, mdiSwapVertical } from '@mdi/js';
   import { getContext, onMount } from 'svelte';
@@ -168,29 +169,7 @@
 
     accounts.set(updatedList);
 
-    const keyWillBeDeleted = [
-      'server',
-      'ar',
-      'wl',
-      'todos',
-      'wish-counter-character-event',
-      'wish-counter-weapon-event',
-      'wish-counter-standard',
-      'wish-counter-beginners',
-      'wish-uid',
-      'characters',
-      'weapons',
-      'achievement',
-      'collectables-updated',
-      'furnishing',
-      'furnishing-inventory',
-      'furnishing-set-placed',
-      'furnishing-set-character',
-      'fishing',
-      'spincrystals',
-    ];
-
-    for (let k of keyWillBeDeleted) {
+    for (let k of accountKeys) {
       await localforage.removeItem(`${prefix}${k}`);
     }
 
@@ -213,26 +192,7 @@
   async function resetAccount() {
     const prefix = getAccountPrefix();
 
-    const keyWillBeDeleted = [
-      'todos',
-      'wish-counter-character-event',
-      'wish-counter-weapon-event',
-      'wish-counter-standard',
-      'wish-counter-beginners',
-      'wish-uid',
-      'characters',
-      'weapons',
-      'achievement',
-      'collectables-updated',
-      'furnishing',
-      'furnishing-inventory',
-      'furnishing-set-placed',
-      'furnishing-set-character',
-      'fishing',
-      'spincrystals',
-    ];
-
-    for (let k of keyWillBeDeleted) {
+    for (let k of resetKeys) {
       await localforage.removeItem(`${prefix}${k}`);
     }
 
@@ -255,34 +215,13 @@
 
   async function setMainAccount() {
     const prefix = getAccountPrefix();
-    const keyWillBeMoved = [
-      'server',
-      'ar',
-      'wl',
-      'todos',
-      'wish-counter-character-event',
-      'wish-counter-weapon-event',
-      'wish-counter-standard',
-      'wish-counter-beginners',
-      'wish-uid',
-      'characters',
-      'weapons',
-      'achievement',
-      'collectables-updated',
-      'furnishing',
-      'furnishing-inventory',
-      'furnishing-set-placed',
-      'furnishing-set-character',
-      'fishing',
-      'spincrystals',
-    ];
 
     const temp = {};
-    for (let k of keyWillBeMoved) {
+    for (let k of accountKeys) {
       temp[k] = await localforage.getItem(k);
     }
 
-    for (let k of keyWillBeMoved) {
+    for (let k of accountKeys) {
       const data = await localforage.getItem(`${prefix}${k}`);
       await localforage.setItem(k, data);
       await localforage.setItem(`${prefix}${k}`, temp[k]);
