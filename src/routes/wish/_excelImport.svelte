@@ -2,6 +2,7 @@
   import { t, dictionary, locale } from 'svelte-i18n';
   import { Workbook, ValueType } from 'exceljs';
   import dayjs from 'dayjs';
+  import { getWishFileType } from '../../utils/wishFileType';
 
   import Button from '../../components/Button.svelte';
   import { pushToast } from '../../stores/toast';
@@ -586,17 +587,10 @@
   }
 
   function checkFile(file) {
-    console.log(file.type);
-    if (
-      file.type === 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' ||
-      file.type === 'application/wps-office.xlsx'
-    ) {
+    const type = getWishFileType(file);
+    if (type === 'xlsx') {
       readExcel(file);
-    } else if (
-      file.type === 'text/csv' ||
-      file.type === 'application/vnd.ms-excel' ||
-      file.type === 'text/comma-separated-values'
-    ) {
+    } else if (type === 'csv') {
       readCSV(file);
     } else {
       pushToast($t('wish.excel.errorInvalidFile') + ` [${file.type}]`, 'error');
